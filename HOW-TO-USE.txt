@@ -1,0 +1,46 @@
+Kick VOD Downloader
+Made by AcuteDisputeYT
+
+Why this exists
+
+In 2023 I posted "How To Save Kick VOD's - Easiest Method No Hassle" and it did very well:
+https://www.youtube.com/watch?v=q4618IknIuE
+
+I am remaking that video, and this time I built my own program so people can download their Kick VODs without the hassle. Paste the link, click Download, and the video lands in your Downloads folder.
+
+
+What it does
+
+This app downloads a Kick.com VOD and saves it as an mp4 in your Downloads folder.
+You do not need to install Python or anything else. Just run KickVODDownloader.exe.
+
+
+How to use it
+
+1. Open KickVODDownloader.exe.
+   The window is black and yellow. The title says "Kick VOD Downloader - by AcuteDisputeYT".
+
+2. On Kick, open the VOD you want to save.
+   Click the address bar at the top of your browser and copy the whole link.
+   It should look like this:
+   https://kick.com/video/........
+
+3. Click the text box in the app and paste the link (Ctrl+V).
+   You can also press Enter instead of clicking the button.
+
+4. Click the yellow Download button.
+   The bar fills up while it downloads, and the status line shows the percent.
+
+5. When it says "Done! Saved to Downloads", open your Downloads folder.
+   The video is an mp4 named after the VOD title.
+   Your Downloads folder is usually:
+   C:\Users\YourName\Downloads
+
+
+Good to know
+
+- Only kick.com links work. If the link is from another site, the app will ask you to paste a Kick link.
+- Long VODs can take a while and use a lot of disk space. Leave the app open until it finishes.
+- If a download fails, a popup tells you why. The usual cause is a bad or expired link. Copy the link from the address bar again and retry.
+- Windows Defender sometimes warns about this kind of app the first time you open it. That is a common false alarm for apps built this way.
+- Only download VODs you have the right to save, such as your own streams or videos you have permission to keep.
